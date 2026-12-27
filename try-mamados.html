@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b09">
+<title>Try MamadOS — پیش‌نمایش تعاملی</title>
+<style>
+:root{--bg:#080b09;--panel:#101713;--green:#39ff88;--muted:#a5b3aa;--line:#203329;--white:#f3fff7}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#12301f 0,transparent 48%),var(--bg);color:var(--white);font-family:Tahoma,"Segoe UI",sans-serif;line-height:1.8}.wrap{width:min(1100px,94%);margin:auto}header{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}a{color:var(--green);text-decoration:none}.brand{font-weight:900;font-size:21px}.brand b{color:var(--green)}h1{font-size:clamp(30px,6vw,48px);margin:35px 0 5px}p{color:var(--muted)}.tag{color:var(--green);font-size:12px;letter-spacing:1px;font-weight:bold}.notice{border:1px solid #665326;background:#211c0e;color:#f0dfad;border-radius:12px;padding:14px 17px;margin:18px 0 24px}.desktop{position:relative;min-height:480px;border:1px solid #28513a;border-radius:18px;overflow:hidden;background:linear-gradient(145deg,#102819,#07100b 70%);box-shadow:0 20px 70px #0008}.wallpaper{min-height:430px;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:25px}.logo{font-size:clamp(38px,8vw,68px);font-weight:900;color:var(--green);text-shadow:0 0 30px #39ff8840}.wallpaper small{color:#d2e8d9}.taskbar{height:50px;background:#0b130eeb;border-top:1px solid #31523c;display:flex;align-items:center;justify-content:center;gap:12px;padding:7px;position:absolute;bottom:0;left:0;right:0;backdrop-filter:blur(12px)}button{font:inherit;cursor:pointer;border:1px solid #31523c;background:#14251a;color:var(--white);border-radius:9px;padding:7px 13px}button:hover{border-color:var(--green);color:var(--green)}.start{background:var(--green);color:#061109;font-weight:bold;border:0}.window{display:none;position:absolute;inset:45px 7% 75px;background:#101713f5;border:1px solid #39ff8880;border-radius:14px;box-shadow:0 15px 50px #0009;padding:18px;overflow:auto}.window h2{color:var(--green);margin:0 0 8px}.window.open{display:block}.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:15px}.app{padding:14px;background:#142019;border:1px solid var(--line);border-radius:10px;text-align:center}.app span{font-size:25px;display:block}.controls{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin:18px 0}.hint{text-align:center;font-size:13px}.clock{position:absolute;top:14px;left:18px;color:#d4e7d9;font-size:13px}footer{border-top:1px solid var(--line);margin-top:35px;padding:20px 0;color:var(--muted);font-size:13px}
+</style></head>
+<body><div class="wrap">
+<header><a class="brand" href="index.html">♛ Mamad<b>OS</b></a><a href="index.html">بازگشت به سایت ←</a></header>
+<main>
+<div class="tag">INTERACTIVE CONCEPT</div>
+<h1>Try <span style="color:var(--green)">MamadOS</span></h1>
+<p>یک پیش‌نمایش کوچک و تعاملی از ظاهر پیشنهادی MamadOS را همین‌جا امتحان کن.</p>
+<div class="notice"><strong>توجه:</strong> این فقط یک شبیه‌ساز نمایشی داخل مرورگر است؛ خود سیستم‌عامل MamadOS نیست و برنامه‌های واقعی ویندوز را اجرا نمی‌کند. نسخهٔ ISO هنوز منتشر نشده است.</div>
+<section class="desktop" aria-label="پیش‌نمایش دسکتاپ MamadOS">
+<div class="clock" id="clock">MamadOS Preview</div>
+<div class="wallpaper"><div class="logo">♛ MamadOS</div><small>FREE · CLEAN · YOURS</small><p>به پیش‌نمایش تعاملی خوش آمدی</p></div>
+<div class="window" id="startWindow"><h2>منوی شروع</h2><p>به محیط مفهومی MamadOS خوش آمدی.</p><div class="apps"><div class="app"><span>⚙️</span>تنظیمات</div><div class="app"><span>📁</span>فایل‌ها</div><div class="app"><span>🌐</span>مرورگر</div><div class="app"><span>⌨️</span>ترمینال</div></div></div>
+<div class="window" id="settingsWindow"><h2>تنظیمات نمایشی</h2><p>این بخش صرفاً نمونه‌ای از صفحهٔ تنظیمات است.</p><div class="app">تم رابط: تیره با سبز نئونی</div><div class="app">حساب کاربری: پیش‌نمایش محلی</div><div class="app">وضعیت: نسخهٔ نمایشی مرورگر</div></div>
+<div class="window" id="filesWindow"><h2>فایل‌ها</h2><p>این فایل‌منیجر نمونه است و به فایل‌های دستگاه دسترسی ندارد.</p><div class="app">📁 Documents</div><div class="app">📁 Downloads</div><div class="app">📁 Pictures</div></div>
+<div class="taskbar"><button class="start" id="startBtn">♛ شروع</button><button id="settingsBtn">⚙️</button><button id="filesBtn">📁</button><button id="homeBtn">⌂</button></div>
+</section>
+<div class="controls"><button id="showStart">باز کردن منوی شروع</button><button id="showSettings">تنظیمات</button><button id="showFiles">فایل‌ها</button><button id="closeAll">بستن پنجره‌ها</button></div>
+<p class="hint">برای امتحان کردن، دکمه‌های پایین دسکتاپ یا دکمه‌های بالا را بزن.</p>
+</main><footer>© 2026 MamadOS Project · پیش‌نمایش مفهومی، نه سیستم‌عامل واقعی</footer></div>
+<script>
+const ids=["startWindow","settingsWindow","filesWindow"];
+function show(id){ids.forEach(x=>document.getElementById(x).classList.toggle("open",x===id));}
+function close(){ids.forEach(x=>document.getElementById(x).classList.remove("open"));}
+document.getElementById("startBtn").onclick=()=>show("startWindow");
+document.getElementById("settingsBtn").onclick=()=>show("settingsWindow");
+document.getElementById("filesBtn").onclick=()=>show("filesWindow");
+document.getElementById("homeBtn").onclick=close;
+document.getElementById("showStart").onclick=()=>show("startWindow");
+document.getElementById("showSettings").onclick=()=>show("settingsWindow");
+document.getElementById("showFiles").onclick=()=>show("filesWindow");
+document.getElementById("closeAll").onclick=close;
+</script></body></html>
