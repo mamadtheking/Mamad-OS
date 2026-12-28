@@ -1,0 +1,11 @@
+{
+  "product": "Mamad OS",
+  "channel": "stable",
+  "version": "0.1.0",
+  "status": "development",
+  "releaseNotes": "هنوز نسخهٔ عمومی منتشر نشده است.",
+  "publishedAt": null,
+  "minimumVersion": "0.1.0",
+  "packageUrl": "",
+  "sha256": ""
+}
