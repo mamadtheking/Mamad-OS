@@ -2,40 +2,56 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#080b09">
-<title>Try MamadOS — پیش‌نمایش تعاملی</title>
+<meta name="theme-color" content="#080d0a">
+<title>Try MamadOS — دسکتاپ تعاملی</title>
 <style>
-:root{--bg:#080b09;--panel:#101713;--green:#39ff88;--muted:#a5b3aa;--line:#203329;--white:#f3fff7}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#12301f 0,transparent 48%),var(--bg);color:var(--white);font-family:Tahoma,"Segoe UI",sans-serif;line-height:1.8}.wrap{width:min(1100px,94%);margin:auto}header{display:flex;justify-content:space-between;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}a{color:var(--green);text-decoration:none}.brand{font-weight:900;font-size:21px}.brand b{color:var(--green)}h1{font-size:clamp(30px,6vw,48px);margin:35px 0 5px}p{color:var(--muted)}.tag{color:var(--green);font-size:12px;letter-spacing:1px;font-weight:bold}.notice{border:1px solid #665326;background:#211c0e;color:#f0dfad;border-radius:12px;padding:14px 17px;margin:18px 0 24px}.desktop{position:relative;min-height:480px;border:1px solid #28513a;border-radius:18px;overflow:hidden;background:linear-gradient(145deg,#102819,#07100b 70%);box-shadow:0 20px 70px #0008}.wallpaper{min-height:430px;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:25px}.logo{font-size:clamp(38px,8vw,68px);font-weight:900;color:var(--green);text-shadow:0 0 30px #39ff8840}.wallpaper small{color:#d2e8d9}.taskbar{height:50px;background:#0b130eeb;border-top:1px solid #31523c;display:flex;align-items:center;justify-content:center;gap:12px;padding:7px;position:absolute;bottom:0;left:0;right:0;backdrop-filter:blur(12px)}button{font:inherit;cursor:pointer;border:1px solid #31523c;background:#14251a;color:var(--white);border-radius:9px;padding:7px 13px}button:hover{border-color:var(--green);color:var(--green)}.start{background:var(--green);color:#061109;font-weight:bold;border:0}.window{display:none;position:absolute;inset:45px 7% 75px;background:#101713f5;border:1px solid #39ff8880;border-radius:14px;box-shadow:0 15px 50px #0009;padding:18px;overflow:auto}.window h2{color:var(--green);margin:0 0 8px}.window.open{display:block}.apps{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-top:15px}.app{padding:14px;background:#142019;border:1px solid var(--line);border-radius:10px;text-align:center}.app span{font-size:25px;display:block}.controls{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin:18px 0}.hint{text-align:center;font-size:13px}.clock{position:absolute;top:14px;left:18px;color:#d4e7d9;font-size:13px}footer{border-top:1px solid var(--line);margin-top:35px;padding:20px 0;color:var(--muted);font-size:13px}
-</style></head>
+:root{--g:#39ff88;--bg:#080d0a;--panel:rgba(13,22,16,.94);--line:#28513a;--muted:#aab8ae;--white:#f3fff7}
+*{box-sizing:border-box}body{margin:0;background:#080d0a;color:var(--white);font-family:Tahoma,"Segoe UI",sans-serif;line-height:1.7}.wrap{width:min(1100px,94%);margin:auto}header{display:flex;justify-content:space-between;align-items:center;padding:17px 0;border-bottom:1px solid #203329}a{color:var(--g);text-decoration:none}.brand{font-weight:900;font-size:21px}.brand b{color:var(--g)}h1{font-size:clamp(28px,5vw,43px);margin:28px 0 4px}p{color:var(--muted)}.tag{color:var(--g);font-size:12px;font-weight:bold;letter-spacing:1px}.notice{border:1px solid #665326;background:#211c0e;color:#f0dfad;border-radius:12px;padding:12px 15px;margin:15px 0 20px}.desktop{height:570px;position:relative;overflow:hidden;border:1px solid #326b48;border-radius:18px;background:radial-gradient(ellipse at 50% 35%,#17482b 0,#0b2114 38%,#07100b 78%);box-shadow:0 20px 70px #0009}.desk-icons{position:absolute;top:18px;right:18px;display:grid;gap:13px}.desk-icon{width:76px;border:0;background:transparent;text-align:center;color:#eaffef;padding:7px}.desk-icon span{display:block;font-size:28px}.center{position:absolute;inset:0 0 54px;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;pointer-events:none}.logo{font-size:clamp(40px,8vw,68px);font-weight:900;color:var(--g);text-shadow:0 0 32px #39ff8855}.center small{color:#d2e8d9;letter-spacing:3px}.taskbar{height:54px;position:absolute;bottom:0;left:0;right:0;background:rgba(8,15,10,.88);border-top:1px solid #31523c;backdrop-filter:blur(18px);display:flex;align-items:center;justify-content:center;gap:8px;padding:6px 12px}.taskbar button,.action{font:inherit;cursor:pointer;border:1px solid #31523c;background:#14251a;color:var(--white);border-radius:10px;padding:7px 13px}.taskbar button:hover,.action:hover{border-color:var(--g);color:var(--g)}.startbtn{background:var(--g)!important;color:#061109!important;font-weight:bold;border:0!important}.time{position:absolute;left:13px;bottom:9px;direction:ltr;font-size:12px;color:#d4e7d9}.window{display:none;position:absolute;z-index:3;top:55px;left:50%;transform:translateX(-50%);width:min(540px,92%);max-height:450px;overflow:auto;background:var(--panel);border:1px solid #39ff8880;border-radius:16px;box-shadow:0 18px 60px #000b;padding:17px;backdrop-filter:blur(20px)}.window.open{display:block}.whead{display:flex;align-items:center;justify-content:space-between;gap:10px}.window h2{color:var(--g);margin:0;font-size:20px}.x{border:0;background:#26352b;color:white;border-radius:8px;padding:4px 10px;cursor:pointer}.search{width:100%;margin:14px 0;padding:11px;border:1px solid var(--line);border-radius:10px;background:#09120c;color:white;font:inherit}.apps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.app{border:1px solid var(--line);border-radius:12px;background:#142019;color:var(--white);padding:13px 6px;text-align:center;cursor:pointer}.app:hover{border-color:var(--g);background:#193323}.app span{display:block;font-size:26px}.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.tile{background:#142019;border:1px solid var(--line);padding:12px;border-radius:10px}.hint{text-align:center;font-size:13px}.controls{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:16px 0}footer{border-top:1px solid #203329;margin-top:30px;padding:18px 0;color:var(--muted);font-size:13px}@media(max-width:520px){.desktop{height:520px}.apps{grid-template-columns:repeat(2,1fr)}.taskbar{gap:5px}.taskbar button{padding:6px 9px}.desk-icons{gap:4px}.desk-icon{width:64px}}
+</style>
+</head>
 <body><div class="wrap">
 <header><a class="brand" href="index.html">♛ Mamad<b>OS</b></a><a href="index.html">بازگشت به سایت ←</a></header>
-<main>
-<div class="tag">INTERACTIVE CONCEPT</div>
-<h1>Try <span style="color:var(--green)">MamadOS</span></h1>
-<p>یک پیش‌نمایش کوچک و تعاملی از ظاهر پیشنهادی MamadOS را همین‌جا امتحان کن.</p>
-<div class="notice"><strong>توجه:</strong> این فقط یک شبیه‌ساز نمایشی داخل مرورگر است؛ خود سیستم‌عامل MamadOS نیست و برنامه‌های واقعی ویندوز را اجرا نمی‌کند. نسخهٔ ISO هنوز منتشر نشده است.</div>
-<section class="desktop" aria-label="پیش‌نمایش دسکتاپ MamadOS">
-<div class="clock" id="clock">MamadOS Preview</div>
-<div class="wallpaper"><div class="logo">♛ MamadOS</div><small>FREE · CLEAN · YOURS</small><p>به پیش‌نمایش تعاملی خوش آمدی</p></div>
-<div class="window" id="startWindow"><h2>منوی شروع</h2><p>به محیط مفهومی MamadOS خوش آمدی.</p><div class="apps"><div class="app"><span>⚙️</span>تنظیمات</div><div class="app"><span>📁</span>فایل‌ها</div><div class="app"><span>🌐</span>مرورگر</div><div class="app"><span>⌨️</span>ترمینال</div></div></div>
-<div class="window" id="settingsWindow"><h2>تنظیمات نمایشی</h2><p>این بخش صرفاً نمونه‌ای از صفحهٔ تنظیمات است.</p><div class="app">تم رابط: تیره با سبز نئونی</div><div class="app">حساب کاربری: پیش‌نمایش محلی</div><div class="app">وضعیت: نسخهٔ نمایشی مرورگر</div></div>
-<div class="window" id="filesWindow"><h2>فایل‌ها</h2><p>این فایل‌منیجر نمونه است و به فایل‌های دستگاه دسترسی ندارد.</p><div class="app">📁 Documents</div><div class="app">📁 Downloads</div><div class="app">📁 Pictures</div></div>
-<div class="taskbar"><button class="start" id="startBtn">♛ شروع</button><button id="settingsBtn">⚙️</button><button id="filesBtn">📁</button><button id="homeBtn">⌂</button></div>
+<main><div class="tag">INTERACTIVE DESKTOP PREVIEW</div>
+<h1>دسکتاپ <span style="color:var(--g)">MamadOS</span></h1>
+<p>منوی شروع، برنامه‌ها و نوار وظیفه را امتحان کن.</p>
+<div class="notice"><b>نسخهٔ نمایشی:</b> این محیط داخل مرورگر اجرا می‌شود و سیستم‌عامل واقعی نیست. به فایل‌ها یا برنامه‌های دستگاه دسترسی ندارد؛ ISO هنوز منتشر نشده است.</div>
+<section class="desktop" aria-label="دسکتاپ نمایشی MamadOS">
+<div class="desk-icons">
+<button class="desk-icon" data-open="files"><span>📁</span>فایل‌ها</button>
+<button class="desk-icon" data-open="settings"><span>⚙️</span>تنظیمات</button>
+<button class="desk-icon" data-open="about"><span>♛</span>درباره</button>
+</div>
+<div class="center"><div class="logo">♛ MamadOS</div><small>FREE · CLEAN · YOURS</small><p>دسکتاپی ساده، سبز و متعلق به تو</p></div>
+<section class="window" id="startWindow">
+<div class="whead"><h2>♛ منوی شروع</h2><button class="x" data-close>✕</button></div>
+<input class="search" id="appSearch" placeholder="جست‌وجوی برنامه..." aria-label="جست‌وجوی برنامه">
+<div class="apps" id="appGrid">
+<button class="app" data-open="settings"><span>⚙️</span>تنظیمات</button>
+<button class="app" data-open="files"><span>📁</span>فایل‌ها</button>
+<button class="app" data-open="browser"><span>🌐</span>مرورگر</button>
+<button class="app" data-open="terminal"><span>⌨️</span>ترمینال</button>
+<button class="app" data-open="about"><span>♛</span>درباره MamadOS</button>
+<button class="app" data-open="updates"><span>↻</span>به‌روزرسانی</button>
+</div></section>
+<section class="window" id="settingsWindow"><div class="whead"><h2>⚙️ تنظیمات</h2><button class="x" data-close>✕</button></div><p>تنظیمات نمایشی محیط MamadOS</p><div class="tiles"><div class="tile">🎨 تم: مشکی + سبز نئونی</div><div class="tile">🌐 زبان: فارسی</div><div class="tile">👤 حساب: محلی (دمو)</div><div class="tile">🔔 آپدیت: دستی</div></div></section>
+<section class="window" id="filesWindow"><div class="whead"><h2>📁 فایل‌ها</h2><button class="x" data-close>✕</button></div><p>ساختار نمونه؛ این پوشه‌ها واقعی نیستند.</p><div class="tiles"><div class="tile">📁 Documents</div><div class="tile">📁 Downloads</div><div class="tile">📁 Pictures</div><div class="tile">📁 Music</div></div></section>
+<section class="window" id="browserWindow"><div class="whead"><h2>🌐 مرورگر</h2><button class="x" data-close>✕</button></div><p>نمونهٔ ظاهری مرورگر MamadOS. در این دمو وب‌گردی واقعی فعال نیست.</p><div class="tile">صفحهٔ خانه · جست‌وجو در اینترنت</div></section>
+<section class="window" id="terminalWindow"><div class="whead"><h2>⌨️ ترمینال</h2><button class="x" data-close>✕</button></div><p style="color:var(--g)">MamadOS Terminal [Demo]</p><div class="tile">mamad@mamados:~$ <br>این فقط تصویر نمایشی ترمینال است.</div></section>
+<section class="window" id="aboutWindow"><div class="whead"><h2>♛ درباره MamadOS</h2><button class="x" data-close>✕</button></div><p>MamadOS یک پروژهٔ در حال توسعه با ظاهر اختصاصی مشکی و سبز است.</p><div class="tile">وضعیت پروژه: در حال توسعه<br>نسخهٔ نمایشی: 0.1.0<br>ISO: هنوز منتشر نشده</div></section>
+<section class="window" id="updatesWindow"><div class="whead"><h2>↻ به‌روزرسانی</h2><button class="x" data-close>✕</button></div><p>بررسی به‌روزرسانی در این پیش‌نمایش شبیه‌سازی شده و هیچ فایلی دریافت نمی‌شود.</p><div class="tile" id="updateStatus">وضعیت: نسخهٔ نمایشی</div><button class="action" id="checkUpdate">بررسی نمایشی</button></section>
+<div class="taskbar"><button class="startbtn" id="startBtn">♛ شروع</button><button data-open="files" aria-label="فایل‌ها">📁</button><button data-open="settings" aria-label="تنظیمات">⚙️</button><button data-open="browser" aria-label="مرورگر">🌐</button><div class="time" id="clock">--:--</div></div>
 </section>
-<div class="controls"><button id="showStart">باز کردن منوی شروع</button><button id="showSettings">تنظیمات</button><button id="showFiles">فایل‌ها</button><button id="closeAll">بستن پنجره‌ها</button></div>
-<p class="hint">برای امتحان کردن، دکمه‌های پایین دسکتاپ یا دکمه‌های بالا را بزن.</p>
-</main><footer>© 2026 MamadOS Project · پیش‌نمایش مفهومی، نه سیستم‌عامل واقعی</footer></div>
+<div class="controls"><button class="action" data-open="start">منوی شروع</button><button class="action" data-open="settings">تنظیمات</button><button class="action" data-open="files">فایل‌ها</button><button class="action" data-close>بستن پنجره‌ها</button></div>
+<p class="hint">برای باز کردن برنامه‌ها روی آیکون‌ها بزن؛ برای بستن پنجره از ✕ استفاده کن.</p>
+</main><footer>© MamadOS Project · پیش‌نمایش مفهومی، نه سیستم‌عامل واقعی</footer></div>
 <script>
-const ids=["startWindow","settingsWindow","filesWindow"];
-function show(id){ids.forEach(x=>document.getElementById(x).classList.toggle("open",x===id));}
-function close(){ids.forEach(x=>document.getElementById(x).classList.remove("open"));}
-document.getElementById("startBtn").onclick=()=>show("startWindow");
-document.getElementById("settingsBtn").onclick=()=>show("settingsWindow");
-document.getElementById("filesBtn").onclick=()=>show("filesWindow");
-document.getElementById("homeBtn").onclick=close;
-document.getElementById("showStart").onclick=()=>show("startWindow");
-document.getElementById("showSettings").onclick=()=>show("settingsWindow");
-document.getElementById("showFiles").onclick=()=>show("filesWindow");
-document.getElementById("closeAll").onclick=close;
+const ids=['start','settings','files','browser','terminal','about','updates'];
+function closeAll(){ids.forEach(id=>document.getElementById(id+'Window').classList.remove('open'))}
+function show(id){closeAll();if(id==='start')document.getElementById('startWindow').classList.add('open');else document.getElementById(id+'Window').classList.add('open')}
+document.querySelectorAll('[data-open]').forEach(el=>el.addEventListener('click',()=>show(el.dataset.open)));
+document.querySelectorAll('[data-close]').forEach(el=>el.addEventListener('click',closeAll));
+document.getElementById('startBtn').addEventListener('click',()=>{const w=document.getElementById('startWindow');if(w.classList.contains('open'))closeAll();else show('start')});
+document.getElementById('appSearch').addEventListener('input',e=>{const q=e.target.value.trim().toLocaleLowerCase('fa');document.querySelectorAll('#appGrid .app').forEach(a=>a.hidden=!a.textContent.toLocaleLowerCase('fa').includes(q))});
+document.getElementById('checkUpdate').addEventListener('click',()=>document.getElementById('updateStatus').textContent='وضعیت: این نسخه فقط نمایشی است؛ آپدیت واقعی بررسی نشد.');
+function tick(){document.getElementById('clock').textContent=new Intl.DateTimeFormat('fa-IR',{hour:'2-digit',minute:'2-digit'}).format(new Date())}tick();setInterval(tick,30000);
 </script></body></html>
